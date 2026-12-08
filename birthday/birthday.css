@@ -1,0 +1,89 @@
+body{
+    text-align:center;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    font-family:'happy monkey', cursive;
+    background: linear-gradient( lightcyan, darkcyan);
+    color:lightpink;
+    text-shadow:0px 0px 1px black;
+}
+#name-bd {
+    background:lightblue;
+    padding:5px ;
+    border:1px solid pink;
+    border-radius: 5px;
+}
+#main-img {
+    display:block;
+    margin:0px auto;
+    align-items: center;
+    border:4px solid pink;
+    border-radius: 50%;
+}
+.head {
+    display:flex;
+    flex-direction:column;
+    justify-content:space-around;
+    align-items:center;
+    margin-bottom:80px;
+}
+.gift1 {
+    background-image: url("gift1.jpg");
+    background-size: cover;
+    height:300px;
+    width:300px;
+    border:5px solid pink;
+    border-radius: 5px;
+    margin-bottom: 80px;
+
+}
+.gift1:hover {
+    background-image: url("1gift.jpg");
+    background-size: cover;
+}
+.gift2 {
+    background-image: url("gift1.jpg");
+    background-size: cover;
+    margin:0px auto;
+    height:300px;
+    width:300px;
+    border: 5px solid pink;
+    border-radius: 5px;
+    margin-bottom: 80px;
+}
+.gift2:hover {
+    background-image: urL("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHRvdWZuaW1vcWNoNnN2OTVvOTNpejNubHFrNXRpY2RwenE4dGExZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/5VKbvrjxpVJCM/giphy.gif");
+    background-size: cover;
+}    
+.gift3 {
+    background-image: url("gift1.jpg");
+    background-size: cover;
+    margin:0px auto;
+    height:300px;
+    width:300px;
+    border: 5px  solid pink;
+    border-radius: 5px;
+    margin-bottom: 80px;
+}
+.gift3:hover {
+    background-image: urL("main.jpg");
+    background-size: cover;
+}
+.gift4 {
+    background-image: url("gift1.jpg");
+    background-size: cover;
+    margin:0px auto;
+    height:300px;
+    width:300px;
+    border: 5px  solid pink;
+    border-radius: 5px;
+    margin-bottom:20px;
+}
+.gift4:hover {
+    background-image: url("https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExeHRvdWZuaW1vcWNoNnN2OTVvOTNpejNubHFrNXRpY2RwenE4dGExZSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/JqDeI2yjpSRgdh35oe/giphy.gif");
+    background-size: cover;
+}
+#link {
+    margin-top: 0px;
+}
